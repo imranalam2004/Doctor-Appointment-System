@@ -93,7 +93,7 @@ Backend
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/NikkiAung/Doctor-Appointment-Booking-System.git
+git clone https://github.com/imranalam2004/Doctor-Appointment-System.git
 cd medical-booking-system
 ```
 
